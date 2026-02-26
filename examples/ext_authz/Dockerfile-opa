@@ -1,1 +1,1 @@
-FROM openpolicyagent/opa:0.60.0-istio@sha256:242a2dbe29b668b524daae8446fb00518ab95a46215bbc17d8b80b2d28370841
+FROM openpolicyagent/opa:1.13.2-istio@sha256:b6a4d8c10a60a3c1c7b4fd0836b2ad7cd39070fc0ac969bdfc43224dd68007bf
